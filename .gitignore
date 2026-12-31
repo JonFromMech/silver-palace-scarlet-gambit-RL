@@ -1,0 +1,7 @@
+rust_sim_sp/target/
+target/
+**/__pycache__/
+*.pyc
+*.pyd
+*.so
+.DS_Store
